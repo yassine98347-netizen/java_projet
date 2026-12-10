@@ -1,4 +1,4 @@
-package dao.db;
+package main.java.dao.db;
 
 	import java.sql.Connection;
 	import java.sql.DriverManager;
