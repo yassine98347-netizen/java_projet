@@ -9,6 +9,9 @@
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
 
         <!-- Every @Entity class must be listed here -->
+        <class>dao.ReparationEntities.Client</class>
+        <class>dao.ReparationEntities.Appareil</class>
+        <class>dao.ReparationEntities.Reparation</class>
 
         <properties>
             <!-- Connection (same DB as docker-compose.yml) -->
