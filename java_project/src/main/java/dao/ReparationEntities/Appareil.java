@@ -13,11 +13,7 @@ import javax.persistence.JoinColumn;
 import javax.persistence.ManyToOne;
 import javax.persistence.Table;
 
-/**
- * Appareil déposé par le client pour réparation.
- * Une réparation peut contenir un ou plusieurs appareils.
- * Table : appareil
- */
+
 @Entity
 @Table(name = "appareil")
 @Getter
