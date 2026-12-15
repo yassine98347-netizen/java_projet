@@ -11,10 +11,7 @@ import javax.persistence.GenerationType;
 import javax.persistence.Id;
 import javax.persistence.Table;
 
-/**
- * Client déposant un appareil — SANS compte (pas de login/mot de passe).
- * Table : client
- */
+
 @Entity
 @Table(name = "client")
 @Getter
