@@ -12,6 +12,7 @@
         <class>dao.ReparationEntities.Client</class>
         <class>dao.ReparationEntities.Appareil</class>
         <class>dao.ReparationEntities.Reparation</class>
+        <class>dao.utilisateurEntities.Utilisateur</class>
 		
         <properties>
             <!-- Connection (same DB as docker-compose.yml) -->

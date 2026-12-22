@@ -12,7 +12,7 @@ import javax.persistence.ManyToOne;
 import javax.persistence.Table;
 
 import dao.boutiqueEntities.Boutique;
-import dao.comptesEntities.Utilisateur;
+import dao.utilisateurEntities.Utilisateur;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
