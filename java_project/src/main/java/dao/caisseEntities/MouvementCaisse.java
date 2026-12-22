@@ -15,7 +15,7 @@ import javax.persistence.ManyToOne;
 import javax.persistence.Table;
 
 import dao.boutiqueEntities.Boutique;
-import dao.reparationEntities.Reparation;
+import dao.ReparationEntities.Reparation;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
