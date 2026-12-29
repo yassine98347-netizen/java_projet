@@ -9,16 +9,20 @@
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
 
         <!-- Every @Entity class must be listed here -->
+        <class>dao.boutiqueEntities.Boutique</class>
         <class>dao.ReparationEntities.Client</class>
         <class>dao.ReparationEntities.Appareil</class>
         <class>dao.ReparationEntities.Reparation</class>
         <class>dao.utilisateurEntities.Utilisateur</class>
-		
+        <class>dao.caisseEntities.Caisse</class>
+        <class>dao.caisseEntities.MouvementCaisse</class>
+        <class>dao.historiqueEntities.Historique</class>
+
         <properties>
             <!-- Connection (same DB as docker-compose.yml) -->
             <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
             <property name="hibernate.connection.url"
-                      value="jdbc:mysql://localhost:3306/reparation?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC"/>
+                      value="jdbc:mysql://localhost:3306/reparation?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC&amp;useUnicode=true&amp;characterEncoding=UTF-8"/>
             <property name="hibernate.connection.username" value="root"/>
             <property name="hibernate.connection.password" value="admin"/>
 
